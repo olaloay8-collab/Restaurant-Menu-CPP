@@ -60,6 +60,11 @@ int choice, quantity;
         cin >> addMore;
 
     } while (addMore == 'y' || addMore == 'Y');
+    cout << "\n==========================================" << endl;
+    cout << "        YOUR FINAL BILL: $" << fixed << setprecision(2) << totalBill << endl;
+    cout << "==========================================" << endl;
+    cout << "   Thank you for ordering from us!   " << endl;
+    cout << "==========================================" << endl;
     return 0;
 }
 
