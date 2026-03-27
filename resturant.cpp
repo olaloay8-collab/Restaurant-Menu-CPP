@@ -36,7 +36,16 @@ int main() {
              << menu[i].price << endl;
     }
 
+int choice, quantity;
+    double totalBill = 0;
+    char addMore;
 
+    do {
+        cout << "\nEnter the ID of the dish you want to order: ";
+        cin >> choice;
+        if (choice >= 1 && choice <= 10) {
+            cout << "How many portions of [" << menu[choice-1].name << "]? ";
+            cin >> quantity;
     
     return 0;
 }
