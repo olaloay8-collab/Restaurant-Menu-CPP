@@ -46,7 +46,20 @@ int choice, quantity;
         if (choice >= 1 && choice <= 10) {
             cout << "How many portions of [" << menu[choice-1].name << "]? ";
             cin >> quantity;
-    
+    double itemTotal = menu[choice-1].price * quantity;
+            totalBill += itemTotal;
+
+            cout << "Added to cart: " << quantity << " x " << menu[choice-1].name 
+                 << " = $" << fixed << setprecision(2) << itemTotal << endl;
+        } else {
+            cout << "Invalid ID! Please choose a number from 1 to 10." << endl;
+        }
+
+     
+        cout << "\nWould you like to add another dish? (y/n): ";
+        cin >> addMore;
+
+    } while (addMore == 'y' || addMore == 'Y');
     return 0;
 }
 
